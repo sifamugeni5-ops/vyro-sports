@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Pro Match Football",
+    "category": "Football",
+    "price": 28000,
+    "rating": 4.8,
+    "reviews": 32,
+    "description": "Match-ready football built for consistent control and durability.",
+    "image": "https://images.unsplash.com/photo-1614632537423-1e6c2e7e0c2c?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 2,
+    "name": "Training Basketball",
+    "category": "Basketball",
+    "price": 32000,
+    "rating": 4.7,
+    "reviews": 21,
+    "description": "A dependable basketball for training sessions and pickup games.",
+    "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 3,
+    "name": "Road Running Shoes",
+    "category": "Running",
+    "price": 85000,
+    "rating": 4.9,
+    "reviews": 18,
+    "description": "Lightweight cushioning for daily runs and active days.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 4,
+    "name": "Performance Training Set",
+    "category": "Sportswear",
+    "price": 45000,
+    "rating": 4.6,
+    "reviews": 14,
+    "description": "Comfortable, breathable training essentials.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 5,
+    "name": "Adjustable Dumbbell",
+    "category": "Gym & Fitness",
+    "price": 65000,
+    "rating": 4.8,
+    "reviews": 27,
+    "description": "Versatile strength-training equipment for home workouts.",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 6,
+    "name": "Sports Duffel Bag",
+    "category": "Accessories",
+    "price": 38000,
+    "rating": 4.5,
+    "reviews": 11,
+    "description": "Roomy carry-all for practice, training and travel.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 7,
+    "name": "Football Boots",
+    "category": "Football",
+    "price": 72000,
+    "rating": 4.7,
+    "reviews": 24,
+    "description": "A secure, supportive fit for quick movement on the pitch.",
+    "image": "https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 8,
+    "name": "Training Hoodie",
+    "category": "Sportswear",
+    "price": 52000,
+    "rating": 4.6,
+    "reviews": 9,
+    "description": "A soft layer for warm-ups and everyday wear.",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"
+  }
+]
